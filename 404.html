@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved to https://lekonard.github.io/</title>
+<meta name="robots" content="noindex">
+<script>
+const p = location.pathname.toLowerCase();
+const rules = [["wilhelmus", "#awards"], ["publication", "#publications"], ["teaching", "#teaching"],
+               ["thesis", "konle-ma-thesis.pdf"]];
+const hit = rules.find(([k]) => p.includes(k));
+location.replace("https://lekonard.github.io/" + (hit ? hit[1] : ""));
+</script>
+</head>
+<body>
+<p>This site has moved to <a href="https://lekonard.github.io/">https://lekonard.github.io/</a>.</p>
+</body>
+</html>
